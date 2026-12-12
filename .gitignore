@@ -1,0 +1,15 @@
+target/
+out/
+bin/
+*.class
+*.jar
+*.log
+exports/
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.DS_Store
+Thumbs.db
